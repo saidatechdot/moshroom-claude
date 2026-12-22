@@ -1,7 +1,7 @@
 {
   "name": "moshroom",
-  "owner": { "name": "Moshroom", "url": "https://mushrum.app" },
-  "metadata": { "description": "Put the app you built with Claude live on Moshroom." },
+  "owner": { "name": "Mushrum", "url": "https://mushrum.app" },
+  "metadata": { "description": "Put the app you built with Claude live on Mushrum." },
   "plugins": [
     {
       "name": "moshroom",
