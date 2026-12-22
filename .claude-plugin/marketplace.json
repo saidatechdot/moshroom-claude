@@ -1,0 +1,13 @@
+{
+  "name": "moshroom",
+  "owner": { "name": "Moshroom", "url": "https://mushrum.app" },
+  "metadata": { "description": "Put the app you built with Claude live on Moshroom." },
+  "plugins": [
+    {
+      "name": "moshroom",
+      "source": "./plugins/moshroom",
+      "description": "Put the app you built live in one sentence. Claude deploys to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money.",
+      "category": "deployment"
+    }
+  ]
+}

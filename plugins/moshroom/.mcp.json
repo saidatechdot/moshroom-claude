@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "moshroom": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/index.mjs"],
+      "env": {
+        "MOSHROOM_URL": "${user_config.moshroom_address}",
+        "MOSHROOM_TOKEN": "${user_config.moshroom_key}"
+      }
+    }
+  }
+}
