@@ -2,10 +2,19 @@
   "name": "moshroom",
   "version": "0.1.0",
   "description": "Put the app you built live in one sentence. Claude deploys to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money.",
-  "author": { "name": "Moshroom", "url": "https://mushrum.app" },
+  "author": {
+    "name": "Moshroom",
+    "url": "https://mushrum.app"
+  },
   "homepage": "https://mushrum.app",
   "repository": "https://github.com/saidatechdot/moshroom-claude",
-  "keywords": ["deploy", "hosting", "database", "vibe coding"],
+  "license": "MIT",
+  "keywords": [
+    "deploy",
+    "hosting",
+    "database",
+    "vibe coding"
+  ],
   "userConfig": {
     "moshroom_key": {
       "type": "string",
