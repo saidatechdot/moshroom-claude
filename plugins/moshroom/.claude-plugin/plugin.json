@@ -1,6 +1,6 @@
 {
   "name": "moshroom",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Put the app you built live in one sentence. Claude deploys to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money.",
   "author": {
     "name": "Moshroom",
