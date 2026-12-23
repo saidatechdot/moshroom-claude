@@ -1,6 +1,6 @@
 # Mushrum for Claude
 
-Put the app you built with Claude live on [Mushrum](https://mushrum.app) in one sentence. Claude deploys it to dev, adds a database or storage if your app needs one, sends it to prod when you are happy, and reads your logs when something breaks. Anything that costs money or changes prod waits for your yes.
+Put the app you built with Claude live on [Mushrum](https://mushrum.app) in one sentence. Claude puts it live, adds a database or storage if your app needs one, lets you try changes on a test copy before publishing them, and reads your logs when something breaks. Anything that costs money or changes a live app waits for your yes.
 
 ## Install
 
@@ -23,13 +23,13 @@ Using Claude in the browser or the desktop app instead? Add Mushrum as a connect
 
 ## What Claude can do
 
-Put a folder live, move an app from Lovable, add databases and storage, change settings, connect a domain, add sign-in for your app's users, send dev to prod, go back a version, and read logs and your bill.
+Put a folder live, move an app from Lovable, add databases and storage, change settings, connect a domain, add sign-in for your app's users, make a test copy and publish it, go back a version, and read logs and your bill.
 
 Only you can delete projects or data, see passwords, or change your package and limits. A Mushrum key is blocked from all of these.
 
 ## What this plugin runs and sends
 
-- **A skill**, `put-it-live`: instructions for Claude on how to put an app live safely (dev first, ask before money or prod). It runs nothing by itself.
+- **A skill**, `put-it-live`: instructions for Claude on how to put an app live safely (ask before money or changing a live app). It runs nothing by itself.
 - **A connector**, `plugins/mushrum/server/index.mjs`: one readable file of plain Node with no packages. Claude Code starts it with `node` on your computer. It only talks to your Mushrum address (`https://mushrum.app` unless you change it), with your key, over HTTPS.
 - **What it uploads:** when you ask Claude to deploy a folder, it packs that folder with your system's `tar` and uploads it to Mushrum. It always leaves out `node_modules`, `.git`, `.env` files, `*.pem` and `*.key` files and similar. From `.env` files it sends only the setting **names** (so Mushrum can tell you what is missing), never their values.
 - **What else it sends:** the requests Claude makes through the tools (project names, settings you asked for, which logs to read). Nothing from your conversation beyond that, and nothing to anyone but Mushrum.
