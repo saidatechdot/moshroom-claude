@@ -12,7 +12,7 @@ Then open your project and say:
 
 > Put this live on Mushrum
 
-Using Claude in the browser or the desktop app instead? Add Mushrum as a custom connector: open **[claude.ai/plugins](https://claude.ai/plugins)** (in Claude: Settings → Connectors, then scroll to **Find and add more plugins**; fallback [claude.ai/customize/connectors](https://claude.ai/customize/connectors)), at the top choose **Add → Add custom connector**, paste `https://mushrum.app/mcp` and choose **Continue**. Claude fills in the name and OAuth; choose **Add**, then sign in to Mushrum and allow. In a chat, choose **+ → Connectors** and switch on Mushrum. On a Team or Enterprise plan an Owner adds it first (Organization settings → Connectors → Add → Custom → Web). You sign in with your Mushrum account; no key to copy. See [Deploy with AI](https://mushrum.app/docs/deploy-with-ai).
+Using Claude in the browser or the desktop app instead? Mushrum is in Claude's directory: open **[Mushrum in Claude](https://claude.ai/plugins/id/plugin_01VEpP2TaB9huo2RgpxDHWQs)** (or in Claude: Settings → Connectors, and search for Mushrum), choose **Connect**, then sign in to Mushrum and choose **Allow**. In a chat, choose **+ → Connectors** and switch on Mushrum. On a Team or Enterprise plan an Owner turns it on first (Organization settings → Connectors). You sign in with your Mushrum account; no key to copy. See [Deploy with AI](https://mushrum.app/docs/deploy-with-ai).
 
 ## What Claude can do
 
