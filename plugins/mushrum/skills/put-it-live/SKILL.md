@@ -7,8 +7,10 @@ description: Put the app in this folder live on Mushrum, or change something abo
 
 The person is often not a developer. Use plain words, keep it short, and always end with the link.
 
-1. Call `status` or `list_projects` to see whether this folder already has a Mushrum project.
-2. Call `deploy` for this folder. It goes to **dev** first, which is free to try.
+1. Call `list_projects` to find this app's Mushrum project. Mushrum builds from the GitHub or GitLab repo connected to the project, so the code must be pushed there first.
+   - No project yet? Help them push this folder to a GitHub repo, then send them to https://mushrum.app to create a project from it (one click once GitHub is connected). Built in Lovable? Use `import_from_lovable` instead (below).
+   - New commits not pushed yet? Push them first, so dev gets the latest code.
+2. Call `deploy` for the project. It goes to **dev** first, which is free to try.
 3. If the deploy says the app needs a database or storage (for example Postgres), say so in one sentence and offer to add it with `add_service`. It is connected for them, with no passwords to copy.
 4. If the app needs keys such as an OpenAI key, ask the person for the value and save it with `set_settings`. Never write keys into code.
 5. Give them the dev link and ask them to try it.
