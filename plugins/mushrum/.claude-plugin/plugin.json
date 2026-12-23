@@ -1,8 +1,8 @@
 {
   "name": "mushrum",
   "displayName": "Mushrum",
-  "version": "0.3.1",
-  "description": "Put the app you built with AI live. Ask in plain words: Claude deploys it to dev, adds a database or storage, sends it to prod when you say so, and reads the logs when it breaks.",
+  "version": "0.4.0",
+  "description": "Put the app you built with AI live. Ask in plain words: Claude puts it live, adds a database or storage, lets you try changes on a test copy first, and reads the logs when it breaks.",
   "author": {
     "name": "Mushrum",
     "email": "hello@mushrum.app",
