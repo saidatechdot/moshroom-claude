@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mushrum": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "MUSHRUM_URL": "${user_config.mushrum_address}",
+        "MUSHRUM_TOKEN": "${user_config.mushrum_key}"
+      }
+    }
+  }
+}
