@@ -4,14 +4,7 @@ Put the app you built with Claude live on [Mushrum](https://mushrum.app) in one 
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin marketplace add saidatechdot/moshroom-claude
-/plugin install mushrum@mushrum
-```
-
-Then turn on updates so you always have the newest version: type `/plugin`, open **Marketplaces**, choose **mushrum** and turn on **auto-update**. Claude Code leaves it off for plugins outside Anthropic's own list. (To update by hand: `/plugin marketplace update mushrum`, then restart Claude Code.)
+In Claude Code, add Mushrum from Claude's plugin directory, or add this repository as a plugin marketplace and install **mushrum**. Turn on auto-update for it so you always have the newest version.
 
 The first time Claude uses Mushrum, it asks you to sign in with your Mushrum account in the browser (sign up free at [mushrum.app](https://mushrum.app/signup)). There is no key to copy. Claude sends your app's files straight from the chat, so no GitHub is needed; a project with a connected GitHub or GitLab repo deploys from that instead.
 
@@ -30,8 +23,8 @@ Only you can delete projects or data, see passwords, or change your package and 
 ## What this plugin runs and sends
 
 - **A skill**, `put-it-live`: instructions for Claude on how to put an app live safely (ask before money or changing a live app). It runs nothing by itself.
-- **A connector**: Mushrum's hosted server at `https://mushrum.app/mcp`, listed in `plugins/mushrum/.mcp.json`. Nothing is installed or run on your computer. You sign in with your Mushrum account (OAuth); Claude Code keeps the sign-in.
-- **What it sends:** the requests Claude makes through the tools (project names, settings you asked for, which logs to read). Your app's code: when you ask Claude to put an app live without a connected repo, Claude sends that app's files (never `.env` files, keys or `node_modules`); otherwise Mushrum gets the code from the repo you connected. Nothing from your conversation beyond that, and nothing to anyone but Mushrum.
+- **A connector**: Mushrum's hosted server at `https://mushrum.app/mcp`, listed in the plugin's connector file. Nothing is installed or run on your computer. You sign in with your Mushrum account (OAuth); Claude Code keeps the sign-in.
+- **What it sends:** the requests Claude makes through the tools (project names, settings you asked for, which logs to read). Your app's code: when you ask Claude to put an app live without a connected repo, Claude sends that app's files (never its secrets files, keys or installed packages); otherwise Mushrum gets the code from the repo you connected. Nothing from your conversation beyond that, and nothing to anyone but Mushrum.
 
 ## Privacy Policy
 
@@ -45,12 +38,7 @@ Docs: [mushrum.app/docs](https://mushrum.app/docs) (for agents: [mushrum.app/llm
 
 ## For maintainers
 
-The plugin is a skill plus a pointer to the hosted connector, so there is nothing to build. To release a change, edit the skill, bump `version` in `plugins/mushrum/.claude-plugin/plugin.json`, and push. Check it first with:
-
-```bash
-claude plugin validate .
-claude plugin validate plugins/mushrum
-```
+The plugin is a skill plus a pointer to the hosted connector, so there is nothing to build. To release a change, edit the skill, raise the version in the plugin's manifest, check it with Claude Code's plugin validator, and push.
 
 ## License
 
