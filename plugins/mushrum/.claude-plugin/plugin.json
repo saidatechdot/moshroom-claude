@@ -1,7 +1,8 @@
 {
   "name": "mushrum",
-  "version": "0.3.0",
-  "description": "Put the app you built live in one sentence. Claude deploys it to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money or changes prod.",
+  "displayName": "Mushrum",
+  "version": "0.3.1",
+  "description": "Put the app you built with AI live. Ask in plain words: Claude deploys it to dev, adds a database or storage, sends it to prod when you say so, and reads the logs when it breaks.",
   "author": {
     "name": "Mushrum",
     "email": "hello@mushrum.app",
@@ -9,6 +10,10 @@
   },
   "homepage": "https://mushrum.app",
   "repository": "https://github.com/saidatechdot/moshroom-claude",
+  "documentationUrl": "https://mushrum.app/docs/for-ai-agents",
+  "supportUrl": "https://mushrum.app/help",
+  "privacyPolicyUrl": "https://mushrum.app/privacy",
+  "termsOfServiceUrl": "https://mushrum.app/terms",
   "license": "MIT",
   "keywords": [
     "deploy",
