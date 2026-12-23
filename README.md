@@ -11,33 +11,29 @@ In Claude Code:
 /plugin install mushrum@mushrum
 ```
 
-Claude Code then asks for your **Mushrum key**. Get it on the **Connect Claude** page of your Mushrum dashboard (sign up free at [mushrum.app](https://mushrum.app/signup)).
+The first time Claude uses Mushrum, it asks you to sign in with your Mushrum account in the browser (sign up free at [mushrum.app](https://mushrum.app/signup)). There is no key to copy. Mushrum builds your app from the GitHub or GitLab repo connected to your project on mushrum.app.
 
 Then open your project and say:
 
 > Put this live on Mushrum
 
-Needs Node 20 or newer (Claude Code already has it).
-
-Using Claude in the browser or the desktop app instead? Add Mushrum as a connector there: **Settings → Connectors → Add custom connector**, with the address `https://mushrum.app/mcp`. You sign in with your Mushrum account; no key to copy. See [Deploy with AI](https://mushrum.app/docs/deploy-with-ai).
+Using Claude in the browser or the desktop app instead? Add Mushrum from the connector directory, or as a custom connector: **Settings → Connectors → Add custom connector**, with the address `https://mushrum.app/mcp`. You sign in with your Mushrum account; no key to copy. See [Deploy with AI](https://mushrum.app/docs/deploy-with-ai).
 
 ## What Claude can do
 
 Put a folder live, move an app from Lovable, add databases and storage, change settings, connect a domain, add sign-in for your app's users, make a test copy and publish it, go back a version, and read logs and your bill.
 
-Only you can delete projects or data, see passwords, or change your package and limits. A Mushrum key is blocked from all of these.
+Only you can delete projects or data, see passwords, or change your package and limits, on the Mushrum website. Claude can't do any of these.
 
 ## What this plugin runs and sends
 
 - **A skill**, `put-it-live`: instructions for Claude on how to put an app live safely (ask before money or changing a live app). It runs nothing by itself.
-- **A connector**, `plugins/mushrum/server/index.mjs`: one readable file of plain Node with no packages. Claude Code starts it with `node` on your computer. It only talks to your Mushrum address (`https://mushrum.app` unless you change it), with your key, over HTTPS.
-- **What it uploads:** when you ask Claude to deploy a folder, it packs that folder with your system's `tar` and uploads it to Mushrum. It always leaves out `node_modules`, `.git`, `.env` files, `*.pem` and `*.key` files and similar. From `.env` files it sends only the setting **names** (so Mushrum can tell you what is missing), never their values.
-- **What else it sends:** the requests Claude makes through the tools (project names, settings you asked for, which logs to read). Nothing from your conversation beyond that, and nothing to anyone but Mushrum.
-- **What it keeps on your computer:** nothing. Your key is stored by Claude Code as a sensitive setting.
+- **A connector**: Mushrum's hosted server at `https://mushrum.app/mcp`, listed in `plugins/mushrum/.mcp.json`. Nothing is installed or run on your computer. You sign in with your Mushrum account (OAuth); Claude Code keeps the sign-in.
+- **What it sends:** the requests Claude makes through the tools (project names, settings you asked for, which logs to read). Your code is not uploaded from your computer: Mushrum gets it from the repo you connected. Nothing from your conversation beyond that, and nothing to anyone but Mushrum.
 
 ## Privacy Policy
 
-The connector sends your app's code and the requests above to Mushrum, which runs on Amazon Web Services in the United States (us-east-1). How Mushrum collects, uses, stores, shares and deletes that data, how long it keeps it, and how to reach us is in the full policy: **https://mushrum.app/privacy**. Terms of service: https://mushrum.app/terms.
+The connector sends the requests above to Mushrum, which builds your app from your connected repo. Mushrum runs on Amazon Web Services in the United States (us-east-1). How Mushrum collects, uses, stores, shares and deletes that data, how long it keeps it, and how to reach us is in the full policy: **https://mushrum.app/privacy**. Terms of service: https://mushrum.app/terms.
 
 Questions or a data request: hello@mushrum.app.
 
@@ -47,10 +43,11 @@ Docs: [mushrum.app/docs](https://mushrum.app/docs) (for agents: [mushrum.app/llm
 
 ## For maintainers
 
-`plugins/mushrum/server/index.mjs` is a straight copy of `mcp/index.js` from the Mushrum repo (no build step, no dependencies). To release a change, copy it over, bump `version` in `plugins/mushrum/.claude-plugin/plugin.json`, and push. People get it on their next plugin update. Check it first with:
+The plugin is a skill plus a pointer to the hosted connector, so there is nothing to build. To release a change, edit the skill, bump `version` in `plugins/mushrum/.claude-plugin/plugin.json`, and push. Check it first with:
 
 ```bash
 claude plugin validate .
+claude plugin validate plugins/mushrum
 ```
 
 ## License

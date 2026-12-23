@@ -1,7 +1,8 @@
 {
   "name": "mushrum",
-  "version": "0.3.0",
-  "description": "Put the app you built live in one sentence. Claude puts it live, adds databases and storage, tries changes on a test copy and reads your logs, and asks before anything costs money or changes a live app.",
+  "displayName": "Mushrum",
+  "version": "0.4.0",
+  "description": "Put the app you built with AI live. Ask in plain words: Claude puts it live, adds a database or storage, lets you try changes on a test copy first, and reads the logs when it breaks.",
   "author": {
     "name": "Mushrum",
     "email": "hello@mushrum.app",
@@ -9,6 +10,10 @@
   },
   "homepage": "https://mushrum.app",
   "repository": "https://github.com/saidatechdot/moshroom-claude",
+  "documentationUrl": "https://mushrum.app/docs/for-ai-agents",
+  "supportUrl": "https://mushrum.app/help",
+  "privacyPolicyUrl": "https://mushrum.app/privacy",
+  "termsOfServiceUrl": "https://mushrum.app/terms",
   "license": "MIT",
   "keywords": [
     "deploy",
@@ -16,20 +21,5 @@
     "database",
     "vibe coding",
     "mushrum"
-  ],
-  "userConfig": {
-    "mushrum_key": {
-      "type": "string",
-      "title": "Your Mushrum key",
-      "description": "Get it on the Connect Claude page of your Mushrum dashboard (mushrum.app). It is kept private and only sent to Mushrum.",
-      "sensitive": true,
-      "required": true
-    },
-    "mushrum_address": {
-      "type": "string",
-      "title": "Mushrum address",
-      "description": "Leave this as it is unless the Connect Claude page shows a different address.",
-      "default": "https://mushrum.app"
-    }
-  }
+  ]
 }
