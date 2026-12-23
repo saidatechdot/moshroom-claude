@@ -1,12 +1,18 @@
 {
-  "name": "moshroom",
-  "owner": { "name": "Mushrum", "url": "https://mushrum.app" },
-  "metadata": { "description": "Put the app you built with Claude live on Mushrum." },
+  "name": "mushrum",
+  "owner": {
+    "name": "Mushrum",
+    "email": "hello@mushrum.app",
+    "url": "https://mushrum.app"
+  },
+  "metadata": {
+    "description": "Put the app you built with Claude live on Mushrum."
+  },
   "plugins": [
     {
-      "name": "moshroom",
-      "source": "./plugins/moshroom",
-      "description": "Put the app you built live in one sentence. Claude deploys to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money.",
+      "name": "mushrum",
+      "source": "./plugins/mushrum",
+      "description": "Put the app you built live in one sentence. Claude deploys it to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money or changes prod.",
       "category": "deployment"
     }
   ]

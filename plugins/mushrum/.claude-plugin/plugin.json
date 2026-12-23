@@ -1,9 +1,10 @@
 {
-  "name": "moshroom",
-  "version": "0.1.2",
-  "description": "Put the app you built live in one sentence. Claude deploys to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money.",
+  "name": "mushrum",
+  "version": "0.2.0",
+  "description": "Put the app you built live in one sentence. Claude deploys it to dev, adds databases and storage, sends it to prod and reads your logs, and asks before anything costs money or changes prod.",
   "author": {
     "name": "Mushrum",
+    "email": "hello@mushrum.app",
     "url": "https://mushrum.app"
   },
   "homepage": "https://mushrum.app",
@@ -13,17 +14,18 @@
     "deploy",
     "hosting",
     "database",
-    "vibe coding"
+    "vibe coding",
+    "mushrum"
   ],
   "userConfig": {
-    "moshroom_key": {
+    "mushrum_key": {
       "type": "string",
       "title": "Your Mushrum key",
-      "description": "Get it on the Connect Claude page of your Mushrum dashboard. It is kept private and only sent to Mushrum.",
+      "description": "Get it on the Connect Claude page of your Mushrum dashboard (mushrum.app). It is kept private and only sent to Mushrum.",
       "sensitive": true,
       "required": true
     },
-    "moshroom_address": {
+    "mushrum_address": {
       "type": "string",
       "title": "Mushrum address",
       "description": "Leave this as it is unless the Connect Claude page shows a different address.",
