@@ -12,7 +12,7 @@
     {
       "name": "mushrum",
       "source": "./plugins/mushrum",
-      "description": "Put the app you built live in one sentence. Claude puts it live, adds databases and storage, tries changes on a test copy and reads your logs, and asks before anything costs money or changes prod.",
+      "description": "Put the app you built live in one sentence. Claude puts it live, adds databases and storage, tries changes on a test copy and reads your logs, and asks before anything costs money or changes a live app.",
       "category": "deployment"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "name": "mushrum",
   "version": "0.3.0",
-  "description": "Put the app you built live in one sentence. Claude puts it live, adds databases and storage, tries changes on a test copy and reads your logs, and asks before anything costs money or changes prod.",
+  "description": "Put the app you built live in one sentence. Claude puts it live, adds databases and storage, tries changes on a test copy and reads your logs, and asks before anything costs money or changes a live app.",
   "author": {
     "name": "Mushrum",
     "email": "hello@mushrum.app",
