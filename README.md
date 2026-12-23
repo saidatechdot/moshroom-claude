@@ -11,7 +11,9 @@ In Claude Code:
 /plugin install mushrum@mushrum
 ```
 
-The first time Claude uses Mushrum, it asks you to sign in with your Mushrum account in the browser (sign up free at [mushrum.app](https://mushrum.app/signup)). There is no key to copy. Mushrum builds your app from the GitHub or GitLab repo connected to your project on mushrum.app.
+Then turn on updates so you always have the newest version: type `/plugin`, open **Marketplaces**, choose **mushrum** and turn on **auto-update**. Claude Code leaves it off for plugins outside Anthropic's own list. (To update by hand: `/plugin marketplace update mushrum`, then restart Claude Code.)
+
+The first time Claude uses Mushrum, it asks you to sign in with your Mushrum account in the browser (sign up free at [mushrum.app](https://mushrum.app/signup)). There is no key to copy. Claude sends your app's files straight from the chat, so no GitHub is needed; a project with a connected GitHub or GitLab repo deploys from that instead.
 
 Then open your project and say:
 
